@@ -2,9 +2,9 @@
  * Os parametros devem ser passados pela função
 */
 function multi_2(n1, n2, n3){
-    alert("Ex 2")
     var r= n1* n2 * n3
     alert("O resultado é " + r)
 }
+alert("Ex 2")
 multi_2(parseInt(prompt("Digite o primeiro numero: ")), 
 parseInt(prompt("Digite o segundo numero: ")), parseInt(prompt("Digite o segundo numero: ")))
